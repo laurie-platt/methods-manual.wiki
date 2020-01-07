@@ -1,6 +1,6 @@
 Welcome to the Methods Manual wiki!
 
-This wiki is not the Methods Manual, but it includes information about the manual, including its development.
+This wiki is not the Methods Manual itself, but it contains information about the manual, including its development.
 
 We are initially wondering whether the Methods Manual should itself be a wiki. Here's a couple of definitions of a wiki to help us consider this:
 
