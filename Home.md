@@ -10,4 +10,4 @@ On the basis of the first definition, we could consider the proposed collaborati
 
 > A wiki is a knowledge base website on which users collaboratively modify and structure content directly from the web browser. In a typical wiki, text is written using a simplified markup language and often edited with the help of a rich-text editor. A wiki is run using wiki software, otherwise known as a wiki engine.
 
-On the basis of the second definition, the proposed methods manual is not a wiki, rather it is a collaboration by a select few on a document, making use of collaboration tools and the flexibility of markdown, including output to a static website.
+On the basis of the second definition, the proposed methods manual in this repo is not a wiki, rather it is a collaboration by a select few on a document, making use of collaboration tools and the flexibility of markdown, including output to a static website.
