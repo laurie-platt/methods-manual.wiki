@@ -6,7 +6,7 @@ Someone takes responsibility for manually coordinating different sections and up
 # Word on Sharepoint
 Includes version control and collaboration. Current version of Sharepoint in the Council is not popular and maintenance of permissions is clunky. I've got some sympathy with a recent tweet that said "Sharepoint is never the answer!"
 
-# MS Teams wiki
+# MS Teams Wiki
 This sits on top of a more recent version of Sharepoint, but is half a year a way at least from being implemented in the Council.
 
 # GitHub Wiki
